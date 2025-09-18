@@ -1,0 +1,36 @@
+.sidebar {
+  width: 250px; /* רוחב קבוע */
+  background-color: #f4f4f4; /* רקע אפור בהיר */
+  padding: 20px;
+  border-right: 1px solid #ccc; /* קו הפרדה לצד ימין */
+  min-height: 100vh; /* יתפרס לגובה מלא של המסך */
+  box-sizing: border-box;
+}
+
+.sidebar h2 {
+  margin-top: 0;
+  font-size: 1.5rem;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 5px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  margin: 15px 0;
+}
+
+.sidebar a {
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.sidebar a:hover {
+  color: #0077cc; /* צבע כחול בלחיצה */
+  text-decoration: underline;
+}

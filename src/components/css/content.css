@@ -1,0 +1,37 @@
+.news-container {
+  max-width: 700px; /* רוחב תוכן מוגבל כדי שלא יתפרס על כל המסך */
+  width: 100%;
+  margin: 0 auto; /* מרכז אופקית */
+  padding: 20px;
+}
+
+.news-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.news-card {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.news-card img {
+  width: 150px;
+  object-fit: cover;
+}
+
+.news-card h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.news-card p {
+  margin: 5px 0 0 0;
+  color: #555;
+}
